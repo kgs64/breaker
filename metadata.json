@@ -1,0 +1,6 @@
+{
+  "name": "修复：弹珠强袭（新备份）",
+  "description": "一个具有新波普粗野主义风格的Roguelike打砖块游戏。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
